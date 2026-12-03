@@ -4,17 +4,13 @@
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,js,nuxt,vue,tailwind,nodejs,express,php,mysql,supabase,kotlin,arduino" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Crext3n&layout=compact&theme=radical" alt="langs" />
+  <img src="https://gitshine.com/card/Crext3n?theme=dracula&hide=heatmap" alt="stats" />
 </p>
 
 <h3 align="center">🤝 Connect with me</h3>
 <p align="center">
-  <a href="https://instagram.com/crext3n" target="_blank">
-    <img src="https://skillicons.dev/icons?i=instagram" alt="Instagram" height="40" />
+  <a href="https://crext3n.xyz/#contact" target="_blank">
+    <img src="https://skillicons.dev/icons?i=html" alt="web" height="40" />
   </a>
 </p>
 

@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-  <img src="https://gitshine.com/card/Crext3n?theme=dracula&hide=heatmap" alt="stats" />
+  <img src="https://gitshine.com/card/Crext3n?theme=dark&hide=heatmap" alt="stats" />
 </p>
 
 <h3 align="center">🤝 Connect with me</h3>

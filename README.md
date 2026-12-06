@@ -7,11 +7,4 @@
   <img src="https://gitshine.com/card/Crext3n?theme=dark&hide=heatmap" alt="stats" />
 </p>
 
-<h3 align="center">🤝 Connect with me</h3>
-<p align="center">
-  <a href="https://crext3n.xyz/#contact" target="_blank">
-    <img src="https://skillicons.dev/icons?i=html" alt="web" height="40" />
-  </a>
-</p>
-
 <p align="center"><i>"Da bum tisss"</i></p>
